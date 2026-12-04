@@ -17,7 +17,7 @@ A data science project that combines King County residential real estate data (`
 1. Install dependencies:
    ```bash
    pip install -r requirements.txt
-
+   python train_model.py
    ## Project Phases Overview (Phases 3–5)
 
 
